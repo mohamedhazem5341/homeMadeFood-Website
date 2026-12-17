@@ -49,7 +49,7 @@ function renderConfirmOrder() {
     });
   });
 }
-
+ 
 function confirmClicked() {
   console.log("your food will be on your lamp in 10min")
 }
