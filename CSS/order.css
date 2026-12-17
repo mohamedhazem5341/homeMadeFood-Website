@@ -6,13 +6,14 @@ body {
   justify-content: space-between;
   padding-top: calc(var(--padding) * 6);
 }
-.confirmOrderSection{
-    display: flex;
-    flex-flow: column;
-    gap: 20px;
-    width: 50%;
-    padding: var(--padding);
-    background-color: rgba(191, 191, 191, 0.332);
+.confirmOrderSection {
+  display: flex;
+  flex-flow: column;
+  gap: 20px;
+  width: 70%;
+  padding: var(--padding);
+  border-radius: 10px;
+  background-color: rgba(191, 191, 191, 0.332);
 }
 
 .itemMenuStyle {
@@ -27,7 +28,7 @@ body {
   overflow: hidden;
 }
 .itemMenuStyle .itemImg {
-  width: clamp( 200px, 20vw,280px);
+  width: clamp(200px, 20vw, 280px);
   overflow: hidden;
   border-radius: calc(var(--radius) / 2) calc(var(--radius) / 2) 0 0;
   height: clamp(140px, 12vw, 160px);
@@ -52,7 +53,34 @@ body {
   color: var(--text-describe);
 }
 
-.styleShowTotalPrice{
-  background-color: red;
-  width: 40%;
+.styleShowTotalPrice {
+  display: flex;
+  justify-content: center;
+  padding: var(--padding);
+  background-color: var(--card-bg);
+  border-radius: 10px;
+  width: 24%;
+  height: min-content;
+}
+.styleShowTotalPrice .totalInfo {
+  width: 100%;
+  display: flex;
+  flex-flow: column;
+  gap: 20px;
+}
+.totalInfo .priceInfo {
+  display: flex;
+  flex-flow: column;
+  gap: 8px;
+}
+.totalBtns{
+  display: flex;
+  flex-flow: column;
+  gap: 4px;
+}
+.totalBtns button{
+  color: var(--text-inverse);
+  background-color: var(--text-main);
+  border: var(--glass-border);
+  padding: calc(var(--padding) / 2) var(--padding);
 }
