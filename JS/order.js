@@ -1,9 +1,14 @@
 function renderConfirmOrder() {
-  let confirmOrderSection = document.querySelector(".confirmOrderSection");
-  console.log(confirmOrderSection);
+  let showOrderItem = document.getElementById("showOrderItem");
+  let showTotalPrice = document.getElementById("showTotalPrice");
+  let itemsAmount = 0;
+  let priceBT = 0;
+  let priceAT = 0;
+
   confirmOrder.forEach((confirmItem) => {
     ourMenu.forEach((item) => {
-      if (item.id === confirmItem.items[0]) {
+      if (item.id === confirmItem.item) {
+        let itemPrice = item.price
         let divTemp = `
     <article class="itemMenuStyle" data-type="${item.category}" data-itemId="${item.id}">
     <div class="itemImg">
@@ -12,13 +17,32 @@ function renderConfirmOrder() {
     <div class="itemMenuInfo">
     <h1>${item.name}</h1>
     <h2>${item.price}$</h2>
-    </div>
     <h3>${item.description}</h3>
-    <div class="acBtn">
     </div>
     </article>
     `;
-        confirmOrderSection.innerHTML += divTemp;
+
+        itemsAmount++;
+        priceBT = itemPrice +++ priceBT;
+        priceAT = (priceBT * tax)
+        let totalPriceTemp = `
+    <article>
+    <div>
+    <h3>Items Amount: ${itemsAmount}</h3>
+    <h3>Price Before Tax: ${priceBT}</h3>
+    <h3>Price After Tax: ${priceBT}</h3>
+    <h3></h3>
+      
+      
+    </div>
+    <div>
+    <button>Confirm</button>
+    <button>Cancel</button>
+    </div>
+    </article>
+    `;
+        showOrderItem.innerHTML += divTemp;
+        showTotalPrice.innerHTML = totalPriceTemp;
       }
     });
   });

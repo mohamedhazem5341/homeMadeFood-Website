@@ -133,7 +133,7 @@ orderNowBtn.forEach((orderBtn) => {
     ourMenu.forEach((item) => {
       if (item.id === eo.target.dataset.itemid) {
         window.location.href = "/pages/order.html"
-        confirmOrder.push({ items: [item.id], totalPrice: item.price });
+        confirmOrder.push({ item: item.id });
         localStorage.setItem("confirmOrder", JSON.stringify(confirmOrder));
       }
     });

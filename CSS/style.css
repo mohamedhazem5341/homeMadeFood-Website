@@ -9,6 +9,7 @@
   --text-main: #1c1b1b;
   --text-inverse: #fdfbf7;
   --text-muted: #aeaeaed5;
+  --text-describe: #707070d5;
   /* ////font/// */
   --logo-family: "Cormorant Garamond", serif;
   --heading-family: "Noto Serif", sophisticated serif;
@@ -45,6 +46,7 @@
   --text-main: #f5f5f5;
   --text-inverse: #0a0a0a;
   --text-muted: #595959d5;
+  --text-describe: #b0b0b0d5;
   /* /////// */
   --glass-bg: #c5c3c361;
   --glass-border: 1px solid rgba(176, 176, 176, 0.7);
